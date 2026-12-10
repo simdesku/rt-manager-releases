@@ -1,0 +1,8 @@
+{
+    "version":  "1.3.1",
+    "release_date":  "2026-12-10",
+    "download_url":  "https://github.com/simdesku/rt-manager-releases/releases/download/v1.3.1/ADMIN_RT_PRO_Patch_v1.3.1.zip",
+    "full_url":  "https://github.com/simdesku/rt-manager-releases/releases/download/v1.3.1/ADMIN_RT_PRO_v1.3.1_Full.zip",
+    "sha256":  "0b77070874815ce194c10de998d2fa160bafb7a63a75d12ea9432abe689ccad4",
+    "release_notes":  "v1.3.1: CRUD lengkap (Tambah, Edit, Hapus) pada Ruang Dasa Wisma \u0026 Data Warga, Pemilik \u0026 Penghuni Kos, Keuangan \u0026 Kas RT, Inventaris Aset RT, serta Kelola Template \u0026 Arsip Surat."
+}
